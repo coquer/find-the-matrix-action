@@ -105,3 +105,6 @@ typings/
 .DS_Store
 
 .idea/
+
+# AI assistant artifacts
+context-snapshot.json
