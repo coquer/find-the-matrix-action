@@ -43,4 +43,4 @@ npm test         # lint + unit tests
 npm run package  # build dist/
 ```
 
-Pushes to `solido` rebuild and commit `dist/` automatically.
+Pushes to `master` rebuild and commit `dist/` automatically.
